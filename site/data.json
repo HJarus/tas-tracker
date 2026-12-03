@@ -1,29 +1,29 @@
 {
- "fetchedAt": "2026-11-26T08:08:47.032Z",
- "updated": "2026-11-26",
- "roundDate": "2026-11-26",
- "oldest": "2026-10-29",
+ "fetchedAt": "2026-12-03T07:04:06.395Z",
+ "updated": "2026-12-03",
+ "roundDate": "2026-12-03",
+ "oldest": "2026-11-06",
  "s": {
   "190": {
    "invited": 37,
-   "gold": 7,
-   "second": 30,
+   "gold": 18,
+   "second": 19,
    "lowInv": 316,
-   "roi": 729,
-   "places": 755,
-   "lodged": 137,
-   "notLodged": 86,
+   "roi": 700,
+   "places": 718,
+   "lodged": 141,
+   "notLodged": 72,
    "lowRoll": 0
   },
   "491": {
    "invited": 45,
-   "gold": 4,
-   "second": 41,
-   "lowInv": 73,
-   "roi": 603,
-   "places": 557,
-   "lodged": 89,
-   "notLodged": 84,
+   "gold": 1,
+   "second": 25,
+   "lowInv": 92,
+   "roi": 611,
+   "places": 541,
+   "lodged": 101,
+   "notLodged": 76,
    "lowRoll": 0
   }
  },
@@ -192,6 +192,34 @@
      "places": 557,
      "lodged": 89,
      "notLodged": 84,
+     "lowRoll": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "roundDate": "2026-12-03",
+   "s": {
+    "190": {
+     "invited": 37,
+     "gold": 18,
+     "second": 19,
+     "lowInv": 316,
+     "roi": 700,
+     "places": 718,
+     "lodged": 141,
+     "notLodged": 72,
+     "lowRoll": 0
+    },
+    "491": {
+     "invited": 45,
+     "gold": 1,
+     "second": 25,
+     "lowInv": 92,
+     "roi": 611,
+     "places": 541,
+     "lodged": 101,
+     "notLodged": 76,
      "lowRoll": 0
     }
    }
