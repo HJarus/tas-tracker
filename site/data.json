@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03T07:04:06.395Z",
+ "fetchedAt": "2026-12-08T01:54:54.604Z",
  "updated": "2026-12-03",
  "roundDate": "2026-12-03",
  "oldest": "2026-11-06",
@@ -16,7 +16,7 @@
    "lowRoll": 0
   },
   "491": {
-   "invited": 45,
+   "invited": 26,
    "gold": 1,
    "second": 25,
    "lowInv": 92,
@@ -213,6 +213,34 @@
     },
     "491": {
      "invited": 45,
+     "gold": 1,
+     "second": 25,
+     "lowInv": 92,
+     "roi": 611,
+     "places": 541,
+     "lodged": 101,
+     "notLodged": 76,
+     "lowRoll": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "roundDate": "2026-12-03",
+   "s": {
+    "190": {
+     "invited": 37,
+     "gold": 18,
+     "second": 19,
+     "lowInv": 316,
+     "roi": 700,
+     "places": 718,
+     "lodged": 141,
+     "notLodged": 72,
+     "lowRoll": 0
+    },
+    "491": {
+     "invited": 26,
      "gold": 1,
      "second": 25,
      "lowInv": 92,
